@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+data/processed/
+data/index/
+data/raw/images/
+data/raw/annotations/
+data/raw/manifest.json
+data/raw/kitti_base/
